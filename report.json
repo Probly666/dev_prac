@@ -1,0 +1,9 @@
+[
+    {
+        "id": "SSH-001",
+        "title": "Root login enabled",
+        "severity": "HIGH",
+        "description": "everyone cam login as a root",
+        "recommendations": "change configuration"
+    }
+]
